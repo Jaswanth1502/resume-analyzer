@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Skill Gap Analyzer",
+  "description": "Analyze your resume against job descriptions to identify skill gaps, calculate match scores, and get personalized course recommendations using AI.",
+  "requestFramePermissions": []
+}
